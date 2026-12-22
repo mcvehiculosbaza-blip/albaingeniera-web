@@ -15,7 +15,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f1e8,#0f1f19);--alt:light-dark(#ebe6d6,#16281f);--ink:light-dark(#142a22,#eaf0e9);--mute:light-dark(#4a5d55,#a9bab1);--line:light-dark(#d9d2bd,#27392f);--g:light-dark(#16332a,#8cc4a5);--gd:#16332a;--sun:#f2b705}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,7 +51,6 @@ html{scroll-padding-top:76px}
 .land .cloud.c2{animation-duration:85s;animation-delay:-40s}
 .land .rowt{animation:sway 5s ease-in-out infinite}
 .land .rowt.r2{animation-delay:-1.5s}.banner .rowt.r3{animation-delay:-3s}
-.over .card2{animation:up .9s .3s ease-out both}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease-out,transform .7s ease-out}
 .rv.in{opacity:1;transform:none}
 .sv{transition:transform .25s,box-shadow .25s}.sv:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(0,0,0,.14)}
@@ -62,62 +61,58 @@ html{scroll-padding-top:76px}
 <body>
 
 <style>
-.top{background:#fff;color:#14211c;border-bottom:1px solid #e5e0d0}
-.top .w{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
-.brand{text-decoration:none;display:flex;align-items:center;gap:14px}
-.brand b{display:block;font:800 clamp(20px,2.8vw,28px)/1 Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-.brand small{display:block;font:500 15px Inter,sans-serif;color:#4a5d55;margin-top:4px}
-.info{display:flex;gap:28px;flex-wrap:wrap;margin-left:auto;justify-content:flex-end}
-.info div{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#4a5d55}
-.info svg{width:22px;height:22px;stroke:#c99700;fill:none;stroke-width:1.8;flex:none;margin-top:2px}
-.info b{display:block;font:700 14px Manrope,sans-serif;color:#14211c}
-.info a{text-decoration:none}
-@media(max-width:900px){.info div:not(.ph){display:none}}
-nav{position:sticky;top:0;z-index:5;background:#16332a}
-nav .w{display:flex;justify-content:center;gap:4px;flex-wrap:wrap}
-nav a{color:#eaf0e9;text-decoration:none;font:600 14px Inter,sans-serif;padding:14px 18px}
-nav a:hover{background:#244a3c}
-@media(max-width:560px){nav a{padding:12px 10px;font-size:13px}}
-.banner{position:relative;background:#16332a;line-height:0}
-.banner{overflow:hidden}
-.banner img{width:100%;height:clamp(300px,56vw,680px);display:block;object-fit:cover;object-position:70% 30%;animation:kb 18s ease-out both;transform-origin:70% 0%}
-@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
-.over{position:relative;margin-top:clamp(-110px,-6vw,-40px);z-index:2}
-.over .card2{max-width:660px}
-@media(max-width:760px){.over{margin-top:-30px}.over .card2{max-width:none}}
-.over .card2{background:var(--bg);border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.15);padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
-.over .mark{width:72px;height:72px}
-.over h1{font-size:clamp(30px,4.4vw,48px);margin-bottom:12px}
-.over p{color:var(--mute);font-size:17px;margin:0 0 22px;max-width:46em}
-.over .cta{display:flex;gap:12px;flex-wrap:wrap}
-.over .facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
-.over .facts div{font-size:14px;color:var(--mute)}
-.over .facts b{display:block;font:700 16px Manrope,sans-serif;color:var(--ink)}
-@media(max-width:620px){.over .card2{grid-template-columns:minmax(0,1fr)}.over .mark{width:52px;height:52px}}
-.hero{position:relative}
-@media(min-width:1200px){.hero .over{position:absolute;inset:0;margin:0 auto;display:flex;align-items:center;pointer-events:none}.hero .over .card2{pointer-events:auto;max-width:520px;grid-template-columns:minmax(0,1fr);gap:14px;background:rgba(244,241,232,.95)}.hero .over .mark{width:44px;height:44px;margin-bottom:-4px}.hero .over .facts{gap:20px}}
-@media(min-width:1200px) and (prefers-color-scheme:dark){.hero .over .card2{background:rgba(15,31,25,.93)}}
+.bar{position:sticky;top:0;z-index:5;background:#16332a;color:#fff;font-family:Manrope,sans-serif}
+.bar .in{max-width:1200px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:8px 32px}
+.bar a{color:#fff;text-decoration:none}
+.bar .logo{display:flex;align-items:center;gap:12px;min-height:48px;font-size:20px;font-weight:500;letter-spacing:.06em}
+.bar .logo b{font-weight:800}
+.bar nav{display:flex;align-items:center;gap:32px;font-size:16px;font-weight:600}
+.bar nav a{display:flex;align-items:center;min-height:44px}
+.bar nav a:hover{color:#f2b705}
+.bar nav .tel{font-weight:800}
+.bar nav .mo{display:none}
+.bar a:focus-visible,.mb:focus-visible,.go:focus-visible{outline:2px solid #f2b705;outline-offset:3px}
+.mb{display:none;width:48px;height:48px;padding:0;border:0;background:transparent;color:#fff;place-items:center;cursor:pointer}
+.hero{position:relative;overflow:hidden;background:#16332a;color:#fff;font-family:Manrope,sans-serif;min-height:min(734px,calc(100svh - 76px));display:flex}
+.hero img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:80% 0}
+.hero .sh{position:absolute;inset:0;background:linear-gradient(to right,rgba(16,40,32,.9) 0%,rgba(16,40,32,.78) 38%,rgba(16,40,32,0) 64%)}
+.hero .tx{position:relative;width:100%;max-width:1200px;margin:0 auto;padding:56px 20px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:26px}
+.hero h1{font-size:clamp(42px,5.3vw,76px);line-height:1.02;letter-spacing:-.035em;font-weight:800}
+.hero p{margin:0;max-width:500px;font-size:20px;line-height:1.5;font-weight:500;color:#eef3ee}
+.hero .zo{font-size:16px;font-weight:600;color:#e3ebe4}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:0 36px;border-radius:8px;background:#f2b705;color:#142a22;font-size:18px;font-weight:800;text-decoration:none}
+.go:hover{background:#ffc91f}
+@media(max-width:860px){
+.bar .in{padding:8px 12px 8px 20px;position:relative}
+.bar .logo{font-size:16px;gap:10px}.bar .logo svg{width:32px;height:32px}
+.mb{display:grid}
+.bar nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;padding:4px 20px 20px;background:#16332a;font-size:18px}
+.bar.open nav{display:flex}
+.bar nav a,.bar nav .mo{display:flex;min-height:54px;border-top:1px solid #2c5043}
+.hero{min-height:max(540px,min(780px,calc(100svh - 64px)))}
+.hero img{height:72%}
+.hero .sh{background:linear-gradient(to bottom,rgba(22,51,42,0) 34%,rgba(22,51,42,.9) 47%,#16332a 53%)}
+.hero .tx{justify-content:flex-end;align-items:stretch;gap:16px;padding:0 20px 26px}
+.hero h1{font-size:clamp(34px,10.8vw,56px);line-height:1.04;letter-spacing:-.03em}
+.hero p{font-size:17px;line-height:1.45;color:#e3ebe4}
+.hero .zo{font-size:14px;text-align:center;max-width:none;color:#c9d8cf}
+.go{min-height:56px;font-size:17px}
+}
+@media(max-width:860px) and (max-height:700px){.hero .sh{background:linear-gradient(to bottom,rgba(22,51,42,0) 24%,rgba(22,51,42,.72) 38%,rgba(22,51,42,.94) 48%,#16332a 56%)}}
 </style>
-<div class="top"><div class="w">
-<a class="brand" href="#" aria-label="Alba Ingeniera, inicio"><svg width="56" height="56" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 8 L74 42 L26 42 Z" fill="#16332a"/><path d="M50 28 L80 68 L20 68 Z" fill="#16332a"/><path d="M50 50 L86 92 L14 92 Z" fill="#f2b705"/><rect x="46" y="88" width="8" height="8" fill="#16332a"/></svg><div><b>Alba <span style="font-weight:500">Ingeniera</span></b><small>Ingeniería rural</small></div></a>
-<div class="info">
-<div><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Baza (Granada)</b>Presencial y a distancia</div></div>
-<div><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Técnica colegiada</b>Proyectos firmados</div></div>
-<div class="ph"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><div><b>Teléfono</b><a href="tel:+34697660475">697 660 475</a></div></div>
-</div>
-</div></div>
-<nav><div class="w"><a href="#">Inicio</a><a href="#servicios">Servicios</a><a href="#ayudas">Subvenciones</a><a href="#viabilidad">Viabilidad</a><a href="#contacto">Contacto</a></div></nav>
+<header class="bar" id="bar"><div class="in">
+<a class="logo" href="#" aria-label="Alba Ingeniera, inicio"><svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 8 L74 42 L26 42 Z" fill="#fff"/><path d="M50 28 L80 68 L20 68 Z" fill="#fff"/><path d="M50 50 L86 92 L14 92 Z" fill="#f2b705"/></svg><span><b>ALBA</b> INGENIERA</span></a>
+<button class="mb" id="mb" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 9h20M3 17h20"/></svg></button>
+<nav id="menu" aria-label="Principal"><a href="#jovenes">Jóvenes agricultores</a><a href="#servicios">Servicios</a><a href="#ayudas">Ayudas</a><a class="mo" href="#viabilidad">¿Se puede construir en mi finca?</a><a class="mo" href="#contacto">Contacto</a><a class="tel" href="tel:+34697660475">697 660 475</a></nav>
+</div></header>
 
-<div class="hero"><div class="banner"><img src="portada.jpg" alt="Alba Corral con su chaleco de Alba Ingeniera en una finca de olivos con placas solares"></div>
-<div class="w over"><div class="card2">
-<svg class="mark" width="72" height="72" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 8 L74 42 L26 42 Z" fill="#16332a"/><path d="M50 28 L80 68 L20 68 Z" fill="#16332a"/><path d="M50 50 L86 92 L14 92 Z" fill="#f2b705"/><rect x="46" y="88" width="8" height="8" fill="#16332a"/></svg>
-<div>
-<h1>Proyectos, ayudas y trámites para tu finca</h1>
-<p>Jóvenes agricultores, plantaciones y riego, almacenes, placas solares, valoraciones, Catastro y subvenciones. Te acompaño desde la idea hasta la licencia y el cobro de la ayuda.</p>
-<div class="cta"><a class="btn p" href="#contacto">Solicitar presupuesto</a><a class="btn o" href="https://wa.me/34697660475">Escribir por WhatsApp</a></div>
-<div class="facts"><div><b>Técnica colegiada</b>Firmo y tramito tu proyecto</div><div><b>Todo en uno</b>Proyecto, licencia y ayuda</div><div><b>Presencial y online</b>Visitas o trámites a distancia</div></div>
-</div>
-</div></div></div>
+<div class="hero"><img src="portada.jpg" width="1344" height="756" fetchpriority="high" alt="Alba, con chaleco de Alba Ingeniera, en una finca de olivos con placas solares"><div class="sh" aria-hidden="true"></div>
+<div class="tx">
+<h1>Tu finca, <br>con proyecto, <br>licencia y ayudas</h1>
+<p>Me ocupo de todo el trámite: redacto el proyecto, pido la licencia y solicito la ayuda que te corresponda.</p>
+<a class="go" href="#contacto">Consultar mi caso</a>
+<p class="zo">Granada, Almería y a distancia</p>
+</div></div>
 
 <style>
 .sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
@@ -238,10 +233,7 @@ nav a:hover{background:#244a3c}
 <style>
 footer{background:var(--gd);padding:28px 0;font-size:14px;color:#a9bab1}
 footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.waf{position:fixed;right:18px;bottom:18px;z-index:9;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.2)}
-.waf:focus-visible{outline:2px solid var(--g);outline-offset:3px}
 </style>
-<a class="waf" href="https://wa.me/34697660475" aria-label="Escribir por WhatsApp"><svg width="28" height="28" viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg></a>
 <div class="land" aria-hidden="true"><svg viewBox="0 0 1200 460" preserveAspectRatio="xMidYMax slice">
 <defs><linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16332a"/><stop offset="1" stop-color="#2f5e4a"/></linearGradient></defs>
 <rect width="1200" height="460" fill="url(#sky2)"/>
@@ -281,11 +273,15 @@ const S=[
 {t:'Catastro',i:'map',l:['Georreferenciación','Segregaciones y agrupaciones','Correcciones catastrales']},
 {t:'Forestal y caza',i:'tree',l:['Solicitudes de corta','Planes contra incendios','Planes técnicos de caza']}
 ];
-document.getElementById('sg').innerHTML=S.map(s=>`<div class="sv"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">${I[s.i]}</svg><h3>${s.t}</h3><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+'<div class="sv" style="display:flex;flex-direction:column;justify-content:center"><h3>¿Otro trabajo?</h3><ul><li>Consúltame sin compromiso.</li></ul><a class="btn o" style="margin-top:14px;align-self:start" href="#contacto">Consultar</a></div>';
+document.getElementById('sg').innerHTML=S.map((s,i)=>`<div class="sv"${i?"":' id="jovenes"'}><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">${I[s.i]}</svg><h3>${s.t}</h3><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+'<div class="sv" style="display:flex;flex-direction:column;justify-content:center"><h3>¿Otro trabajo?</h3><ul><li>Consúltame sin compromiso.</li></ul><a class="btn o" style="margin-top:14px;align-self:start" href="#contacto">Consultar</a></div>';
 const A=[['Jóvenes agricultores','Primera instalación'],['Modernización de explotaciones','Naves, riego, equipos'],['Plantaciones y regadío','Cambios de cultivo'],['Placas solares','Autoconsumo'],['Ayudas forestales','Montes privados'],['Apicultura','Sector apícola']];
 document.getElementById('al').innerHTML=A.map(a=>`<li>${a[0]}<span>${a[1]}</span></li>`).join('');
 document.getElementById('tq').innerHTML=['Nueva plantación','Almacén o caseta','Pozo o riego con placas solares','Rehabilitar o legalizar una construcción','Segregar o agrupar parcelas','Otra cosa'].map(x=>`<option>${x}</option>`).join('');
 document.getElementById('ft').innerHTML=['Subvenciones y ayudas',...S.map(s=>s.t),'Otro'].map(x=>`<option>${x}</option>`).join('');
+const bar=document.getElementById("bar"),mb=document.getElementById("mb"),menu=o=>{bar.classList.toggle("open",o);mb.setAttribute("aria-expanded",o)};
+mb.addEventListener("click",()=>menu(!bar.classList.contains("open")));
+document.getElementById("menu").addEventListener("click",e=>{if(e.target.closest("a"))menu(false)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")menu(false)});
 const wa=m=>{const a=document.createElement('a');a.href='https://wa.me/34697660475?text='+encodeURIComponent(m);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()};
 const v=id=>document.getElementById(id).value.trim();
 const send=async(subject,data,okId,btn,waMsg)=>{
